@@ -1,0 +1,6 @@
+{
+  "name": "HireLens AI",
+  "description": "Intelligent, explainable, and bias-tested resume screening agent powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
